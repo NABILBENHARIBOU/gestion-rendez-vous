@@ -360,4 +360,6 @@ npm run web
 ```
 
 ## Auteur
+Nabil Ben HARIBOU
+Dieynaba Allassane SOW
 
